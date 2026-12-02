@@ -72,16 +72,16 @@ button { font-family: inherit; cursor: pointer; }
 .tapestry .strand.filled { border-style: solid; }
 
 /* ---------- board ---------- */
-.board-zone { position: relative; width: 460px; max-width: 92vw; margin: 0 auto; }
+.board-zone { position: relative; width: 420px; max-width: 92vw; margin: 0 auto; }
 .board {
-  display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px;
-  width: 460px; max-width: 92vw; aspect-ratio: 1;
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 7px;
+  width: 420px; max-width: 92vw; aspect-ratio: 1;
 }
 .thread-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; }
 .tile {
   position: relative; background: var(--tile); color: var(--ink);
   border: 2px solid var(--tile-edge); border-radius: 12px;
-  font-size: 34px; font-weight: bold; font-family: Georgia, serif;
+  font-size: 30px; font-weight: bold; font-family: Georgia, serif;
   display: flex; align-items: center; justify-content: center;
   cursor: pointer; user-select: none; transition: transform .08s, background .12s;
 }
@@ -93,9 +93,9 @@ button { font-family: inherit; cursor: pointer; }
 .tile.last-letter { outline: 3px dashed var(--gold); outline-offset: 2px; }
 
 /* ---------- word bar & actions ---------- */
-.word-bar { text-align: center; margin: 16px 0 10px; }
+.word-bar { text-align: center; margin: 12px 0 8px; }
 .word-preview {
-  font-size: 34px; letter-spacing: .18em; min-height: 46px; font-weight: bold;
+  font-size: 28px; letter-spacing: .18em; min-height: 38px; font-weight: bold;
 }
 .word-preview .placeholder { font-size: 17px; letter-spacing: normal; color: var(--cream-dim); font-weight: normal; font-style: italic; }
 .word-preview.valid { color: var(--good); }

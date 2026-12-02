@@ -20,7 +20,7 @@ Then open http://localhost:8080 — no install, no network, everything is plain 
 - **Weave it** — press **Weave** (or Enter). Real words score points and dye their tiles with thread.
 - **Follow the thread** — the next word must start with the last letter of the last word woven. Chain bonus: +25 per chained word.
 - **Snip** — stuck? Spend one of your 2 snips to cut the thread and start anywhere.
-- **Finish the tapestry** — weave 8 words to complete the round. Stars: 650+ points for 3 stars, 450+ for 2.
+- **Finish the tapestry** — weave 8 words to complete the round. Stars: 500+ points for 3 stars, 300+ for 2.
 - **Hint** — highlights a word the board still holds (−15 points). Keyboard: Enter weave, Esc clear, H hint, S snip.
 
 ## Layout

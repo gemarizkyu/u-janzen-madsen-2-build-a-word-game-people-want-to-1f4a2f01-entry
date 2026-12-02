@@ -3,7 +3,7 @@
 // it picks the best chain-legal word it can weave, so every frame is what a real
 // round looks like and the same seed always gives the same frame.
 import { findWords } from './board.js';
-import { GOAL_WORDS, weave } from './game.js';
+import { GOAL_WORDS, snipThread, weave } from './game.js';
 
 /** The best word the solver can weave next, following the thread. */
 function nextWord(game) {
@@ -14,11 +14,12 @@ function nextWord(game) {
   return candidates[0] ?? null;
 }
 
-/** Weave `count` words with the solver. Returns how many it managed. */
+/** Weave `count` words with the solver, snipping the thread when the chain stalls. Returns how many it managed. */
 function playWords(game, count) {
   let woven = 0;
   for (let n = 0; n < count; n += 1) {
-    const pick = nextWord(game);
+    let pick = nextWord(game);
+    if (!pick && snipThread(game)) pick = nextWord(game);
     if (!pick) break;
     game.selected = [...pick.path];
     const result = weave(game);

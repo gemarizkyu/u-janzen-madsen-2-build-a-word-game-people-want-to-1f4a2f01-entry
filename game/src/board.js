@@ -42,7 +42,7 @@ function plantWord(word, board, used, start, rng) {
     path.push(at);
     taken.add(at);
   }
-  for (let step = 0; step < word.length; step += 1) board[path[step]] = word[step];
+  for (let step = 0; step < word.length; step += 1) board[path[step]] = word[step].toUpperCase();
   return path;
 }
 
@@ -87,7 +87,7 @@ export function findWords(letters, maxLen = 7) {
   const seen = new Set();
   const stack = [];
   function dfs(index, word) {
-    const next = word + letters[index];
+    const next = word + letters[index].toLowerCase();
     if (next.length >= 3 && WORDS.has(next) && !seen.has(next)) {
       seen.add(next);
       results.push({ word: next, path: [...stack, index] });

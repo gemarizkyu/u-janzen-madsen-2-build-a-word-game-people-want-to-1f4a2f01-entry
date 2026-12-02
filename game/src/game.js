@@ -24,8 +24,8 @@ export function scoreWord(word, chained) {
 
 /** Stars for a finished round, by score. */
 export function starsFor(score) {
-  if (score >= 650) return 3;
-  if (score >= 450) return 2;
+  if (score >= 500) return 3;
+  if (score >= 300) return 2;
   return 1;
 }
 
